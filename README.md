@@ -78,7 +78,7 @@ Para probar otros escenarios, editar las variables en [`src/main.py`](src/main.p
 
 ## Documentación
 
-El informe académico incluido en [`docs/InformeEEST1_LPR2026_ACT10_Ley_Veit_v1.0.0.pdf`](docs/InformeEEST1_LPR2026_ACT10_Ley_Veit_v1.0.0.pdf) desarrolla:
+El informe académico incluido en (docs/InformeEEST1_LPR2026_ACT10_Ley_Roberts_v1.0.0.pdf) desarrolla:
 
 - **Introducción:** estructura general del informe en formato APA (7ª edición) y conceptos básicos de programación en Python, como condicionales (`if`, `elif`, `else`).
 - **Desarrollo:** temas trabajados en la actividad (entornos de desarrollo, variables, estructuras de control, operadores, tipos de datos, compilación y ejemplos de código), junto con un diagrama de flujo y preguntas técnicas referidas a la Ley 15.678.
